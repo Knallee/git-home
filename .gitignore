@@ -1,0 +1,18 @@
+# SolidCraft lock and backup files
+.~*.lock
+*.bak
+
+# Folder created by the Claude app
+Claude outputs/
+
+# Claude app settings, not part of the project
+claude_desktop_config.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Windows and macOS system files
+Thumbs.db
+desktop.ini
+.DS_Store
