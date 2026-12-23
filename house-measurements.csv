@@ -36,6 +36,7 @@ kitchen_window_height,window_height,mm,MISSING
 kitchen_window_sill,window_sill_height,mm,MISSING: floor to bottom of window
 extension_width,2820 mm,mm,MEASURED: left wall to right wall
 extension_depth,7530 mm,mm,CHECK: C: back wall to front wall; about 180 longer than dining + wall + kitchen
+extension_ceiling_height,ceiling_height,mm,MISSING: floor to ceiling in the extension (bedroom and pantry); uses ceiling_height until measured
 extension_window_width,700 mm,mm,MISSING: all 7 windows are the same model
 extension_window_height,window_height,mm,MISSING: all 7 windows
 extension_window_sill,window_sill_height,mm,MISSING: all 7 windows; floor to bottom of window
@@ -73,6 +74,7 @@ stair_window_right,1195 mm,mm,MISSING: window to hall wall; left + width + right
 stair_window_height,window_height,mm,MISSING
 stair_window_sill,window_sill_height,mm,MISSING: floor to bottom of window
 door_entrance_width,915 mm,mm,MISSING
+door_entrance_left,179 mm,mm,MISSING: left hall wall to door; left + width + right should add up to hall_width (1505)
 door_entrance_right,411 mm,mm,CHECK: door to right hall wall; is this what 411 means?
 door_entrance_height,door_height,mm,MISSING
 door_hall_landing_width,635 mm,mm,MEASURED
