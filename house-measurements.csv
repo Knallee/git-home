@@ -69,6 +69,7 @@ stair_width,977 mm,mm,MISSING: stair wall to front wall; calculated
 stair_wall_left,780 mm,mm,MISSING: outer left wall to where the stair wall starts
 stair_window_left,325 mm,mm,CHECK: D: left wall to window; number faded so scaled from the plan
 stair_window_width,1240 mm,mm,CHECK: D: looks like about 950 on the printed plan
+stair_window_right,1195 mm,mm,MISSING: window to hall wall; left + width + right should add up to the stairwell width (about 2760)
 stair_window_height,window_height,mm,MISSING
 stair_window_sill,window_sill_height,mm,MISSING: floor to bottom of window
 door_entrance_width,915 mm,mm,MISSING
