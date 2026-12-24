@@ -7,6 +7,7 @@ Write `Y` in the `measured` column when a value is measured.
 
 - [ ] `wall_extension_outer_thickness`: outer walls of the extension, at one of its windows. Uses a calculated 225 mm for now.
 - [ ] `opening_pantry_front_width`, `opening_pantry_front_height` and `opening_pantry_front_left`: the existing opening in the south wall of the extension. All three are estimates.
+- [ ] `floor_covering_thickness`: floor covering in the rooms. Uses an estimated 20 mm for now.
 
 ## Check
 
@@ -38,7 +39,10 @@ Write `Y` in the `measured` column when a value is measured.
 - [x] Import the latest measurements (109 parameters) and remove the old names
 - [x] Outer walls and inner walls
 - [x] Openings for windows and doors
-- [ ] Floor and ceiling
+- [x] Floor covering, one part per room
+- [ ] Choose an appearance for each floor
+- [ ] Ceiling
+- [ ] Stair opening in the floor: replace the temporary part `Floor stairs`
 - [x] New wall as a separate part, and new door as a timeline step that can be suppressed
 - [ ] Stairs
 - [ ] Other floors

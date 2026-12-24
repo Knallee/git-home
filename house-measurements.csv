@@ -1,6 +1,7 @@
 name,expression,measured,unit,comment
 scale_factor,1,,,SETTING: 1 = full size; 0.1 = 1:10
 ceiling_height,2576 mm,Y,mm,MISSING: floor to ceiling
+floor_covering_thickness,20 mm,,mm,MISSING: floor covering in all rooms; the top is at zero; estimated
 living_dining_window_width,2120 mm,Y,mm,MEASURED: living room and dining room windows; same model
 living_dining_window_height,1438 mm,Y,mm,MEASURED: living room and dining room windows
 living_dining_window_sill,835 mm,Y,mm,MISSING: living room and dining room windows; floor to bottom of window
