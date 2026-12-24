@@ -1,14 +1,12 @@
 name,expression,measured,unit,comment
 scale_factor,1,,,SETTING: 1 = full size; 0.1 = 1:10
 ceiling_height,2576 mm,Y,mm,MISSING: floor to ceiling
-window_sill_height,900 mm,,mm,MISSING: default for all windows: floor to bottom of window
 living_dining_window_width,2120 mm,Y,mm,MEASURED: living room and dining room windows; same model
 living_dining_window_height,1438 mm,Y,mm,MEASURED: living room and dining room windows
 living_dining_window_sill,835 mm,Y,mm,MISSING: living room and dining room windows; floor to bottom of window
-window_height,living_dining_window_height ,REMOVE,mm,MISSING: default for all other windows
-door_height,2000 mm,REMOVE,mm,MISSING: default for all doors and openings until they get their own value: floor to top of opening
 wall_outer_thickness,325 mm,Y,mm,MISSING: outer walls
 wall_extension_thickness,325 mm,Y,mm,MISSING: between extension and dining room/kitchen
+wall_extension_outer_thickness,225 mm,,mm,MISSING: outer walls of the extension; calculated so that the outside is flush with the house
 wall_middle_thickness,143 mm,Y,mm,MISSING: between dining room and kitchen; also living room and landing
 wall_living_dining_thickness,143 mm,Y,mm,MISSING: between living room and dining room
 wall_hall_kitchen_thickness,143 mm,Y,mm,MISSING: between hall and kitchen
@@ -25,12 +23,12 @@ dining_depth,4111 mm,Y,mm,MEASURED: back wall to front wall
 dining_window_left,577 mm,Y,mm,MEASURED: left wall to window
 dining_window_right,1136 mm,Y,mm,MISSING: window to right wall; calculated from the others
 kitchen_width,3801 mm,Y,mm,MEASURED: left wall to right wall
-kitchen_depth,3075 mm,Y,mm,MEASURED: back wall to front wall at the hall side
-kitchen_window_left,1062 mm,Y,mm,MEASURED: left wall to window frame; 718 + 290
+kitchen_depth,3075 mm,Y,mm,MEASURED: back wall to front wall
+kitchen_window_left,1062 mm,Y,mm,MEASURED: left wall to window
 kitchen_window_width,1366 mm,Y,mm,MEASURED: between the frames
-kitchen_window_right,1391 mm,Y,mm,MEASURED: window frame to right wall; left + frames + width + right is 75 more than kitchen_width
+kitchen_window_right,1391 mm,Y,mm,MEASURED: window to right wall
 kitchen_window_height,1439 mm,Y,mm,MISSING
-kitchen_window_sill,815mm,Y,mm,MISSING: floor to bottom of window
+kitchen_window_sill,815 mm,Y,mm,MISSING: floor to bottom of window
 bedroom_width,2826 mm,Y,mm,MEASURED: left wall to right wall
 pantry_width,2826 mm,Y,mm,MISSING: left wall to right wall; same as bedroom_width until measured
 extension_depth,7530 mm,Y,mm,CHECK: C: back wall to front wall; about 180 longer than dining + wall + kitchen
@@ -39,26 +37,26 @@ extension_window_width,856 mm,Y,mm,MISSING: all 7 windows are the same model
 extension_window_height,1053 mm,Y,mm,MISSING: all 7 windows
 extension_window_sill,840 mm,Y,mm,MISSING: all 7 windows; floor to bottom of window
 bedroom_window_north_left,1050 mm,Y,mm,MISSING: left wall to window
-bedroom_window_north_right,925 mm,Y,mm,
-extension_window1_east_edge,1118 mm,Y,mm,MISSING: north wall to south edge of window 1 (the northernmost)
-extension_window2_east_edge,2352 mm,Y,mm,MISSING: north wall to south edge of window 2
-extension_window3_east_edge,3579 mm,Y,mm,MISSING: north wall to south edge of window 3
-extension_window4_east_edge,4813 mm,Y,mm,MISSING: north wall to south edge of window 4
-extension_window5_east_edge,6042 mm,Y,mm,MISSING: north wall to south edge of window 5
-extension_window6_east_edge,7272 mm,Y,mm,MISSING: north wall to south edge of window 6
+bedroom_window_north_right,925 mm,Y,mm,MEASURED: window to right wall
+extension_window1_south_edge,1118 mm,Y,mm,MISSING: north wall to south edge of window 1 (the northernmost)
+extension_window2_south_edge,2352 mm,Y,mm,MISSING: north wall to south edge of window 2
+extension_window3_south_edge,3579 mm,Y,mm,MISSING: north wall to south edge of window 3
+extension_window4_south_edge,4813 mm,Y,mm,MISSING: north wall to south edge of window 4
+extension_window5_south_edge,6042 mm,Y,mm,MISSING: north wall to south edge of window 5
+extension_window6_south_edge,7272 mm,Y,mm,MISSING: north wall to south edge of window 6
 extension_partition_thickness,100 mm,PLANNED,mm,PLANNED: new wall between bedroom and pantry
 bedroom_depth,4111 mm,PLANNED,mm,PLANNED: back wall to new wall; assumed in line with the dining room/kitchen wall
 pantry_depth,extension_depth - bedroom_depth - extension_partition_thickness,PLANNED,mm,PLANNED: south part; calculated
 hall_width,1507 mm,Y,mm,MEASURED: left wall to right wall
-hall_depth,1938 mm,Y,mm,MEASURED: WC wall to front wall at the left side
+hall_depth,1938 mm,Y,mm,MEASURED: WC wall to front wall
 wc_width,1002 mm,Y,mm,MEASURED: left wall to right wall
 wc_depth,1074 mm,Y,mm,MEASURED: back wall to front wall
 closet_width,487 mm,Y,mm,MISSING: closet G; left wall to right wall
 closet_depth,402 mm,Y,mm,MISSING: closet G; back wall to front wall
 landing_width,2760 mm,Y,mm,MEASURED: left wall to right wall
-landing_width_at_pipe,2450 mm,Y,mm,MEASURED: left wall to chimney
+landing_width_at_pipe,2450 mm,Y,mm,MEASURED: left wall to pipe shaft
 landing_depth,1990 mm,Y,mm,MEASURED: back wall to stair wall
-landing_depth_at_pipe,1680 mm,Y,mm,MEASURED: chimney to stair wall
+landing_depth_at_pipe,1680 mm,Y,mm,MEASURED: pipe shaft to stair wall
 landing_window_right,610 mm,Y,mm,MEASURED: back wall to window
 landing_window_width,950 mm,Y,mm,MEASURED
 landing_window_height,1253 mm,Y,mm,MISSING
@@ -103,10 +101,10 @@ door_kitchen_pantry_back,1110 mm,PLANNED,mm,PLANNED: in kitchen: back wall to ne
 opening_kitchen_dining_width,875 mm,Y,mm,MISSING
 opening_kitchen_dining_height,2042 mm,Y,mm,MISSING
 opening_kitchen_dining_left,1527 mm,Y,mm,MISSING: in kitchen: left wall to opening
-opening_kitchen_dining_right,1431 mm,Y,mm,
+opening_kitchen_dining_right,1431 mm,Y,mm,MEASURED: opening to right wall
 opening_dining_bedroom_width,1080 mm,Y,mm,MISSING
 opening_dining_bedroom_height,2070 mm,Y,mm,MISSING
 opening_dining_bedroom_back,716 mm,Y,mm,MISSING: back wall to opening
-opening_pantry_front_width,1100 mm,PLANNED,mm,MISSING: opening in the front wall
-opening_pantry_front_height,door_height,PLANNED,mm,MISSING
-opening_pantry_front_left,510 mm,PLANNED,mm,MISSING: in pantry: left wall to opening
+opening_pantry_front_width,1100 mm,,mm,MISSING: existing opening in the front wall; estimated from the printed plan
+opening_pantry_front_height,2000 mm,,mm,MISSING: existing opening; estimated
+opening_pantry_front_left,510 mm,,mm,MISSING: in pantry: left wall to existing opening; estimated from the printed plan
