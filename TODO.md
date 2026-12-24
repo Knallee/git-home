@@ -32,7 +32,7 @@ Write `Y` in the `measured` column when a value is measured.
 
 ## Build in SolidCraft
 
-- [ ] Import the latest measurements (109 parameters) and remove the old names
+- [x] Import the latest measurements (109 parameters) and remove the old names
 - [ ] Outer walls and inner walls
 - [ ] Openings for windows and doors
 - [ ] Floor and ceiling
