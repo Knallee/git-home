@@ -45,7 +45,7 @@ extension_window4_south_edge,4813 mm,Y,mm,MISSING: north wall to south edge of w
 extension_window5_south_edge,6042 mm,Y,mm,MISSING: north wall to south edge of window 5
 extension_window6_south_edge,7272 mm,Y,mm,MISSING: north wall to south edge of window 6
 extension_partition_thickness,100 mm,PLANNED,mm,PLANNED: new wall between bedroom and pantry
-bedroom_depth,4111 mm,PLANNED,mm,PLANNED: back wall to new wall; assumed in line with the dining room/kitchen wall
+bedroom_depth,4950 mm,PLANNED,mm,PLANNED: back wall to new wall; centered between window 4 and 5
 pantry_depth,extension_depth - bedroom_depth - extension_partition_thickness,PLANNED,mm,PLANNED: south part; calculated
 hall_width,1507 mm,Y,mm,MEASURED: left wall to right wall
 hall_depth,1938 mm,Y,mm,MEASURED: WC wall to front wall

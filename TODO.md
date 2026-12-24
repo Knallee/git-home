@@ -16,7 +16,7 @@ Write `Y` in the `measured` column when a value is measured.
 
 ## Decide
 
-- [ ] Position of the new wall between bedroom and pantry (`bedroom_depth`). At 4111 it runs into the fourth window. Between 3580 and 3855 it fits between windows 3 and 4.
+- [ ] Final position of the new wall between bedroom and pantry (`bedroom_depth`). At 4950 it is centered between windows 4 and 5. It fits between 4813 and 5086.
 - [ ] Position and size of the new door between kitchen and pantry (`door_kitchen_pantry_...`).
 - [ ] Have the wall between kitchen and extension checked before making the door opening: is it load-bearing, and does the municipality need a notification (anmälan)?
 
@@ -33,7 +33,7 @@ Write `Y` in the `measured` column when a value is measured.
 ## Build in SolidCraft
 
 - [x] Import the latest measurements (109 parameters) and remove the old names
-- [ ] Outer walls and inner walls
+- [x] Outer walls and inner walls
 - [ ] Openings for windows and doors
 - [ ] Floor and ceiling
 - [ ] New wall and new door as separate parts, so they can be hidden
