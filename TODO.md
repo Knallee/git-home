@@ -39,7 +39,7 @@ Write `Y` in the `measured` column when a value is measured.
 - [x] Outer walls and inner walls
 - [x] Openings for windows and doors
 - [ ] Floor and ceiling
-- [ ] New wall and new door as separate parts, so they can be hidden
+- [x] New wall as a separate part, and new door as a timeline step that can be suppressed
 - [ ] Stairs
 - [ ] Other floors
 - [ ] Roof
