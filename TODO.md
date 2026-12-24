@@ -12,6 +12,9 @@ Write `Y` in the `measured` column when a value is measured.
 
 - [ ] `stair_wall_left` (1044): distance from the west wall to where the stair wall starts. Same number as `stair_width`, so check that it was not entered twice.
 - [ ] End of the stair wall: the printed plan shows a short stub pointing north. If it exists, measure how far it sticks out and add a parameter.
+- [ ] Kitchen wall towards the dining room: left + opening + right is 3833, but `kitchen_width` is 3801 (32 too much). The model uses `opening_kitchen_dining_left`.
+- [ ] Stair window wall: left + window + right is 2734, but `landing_width` is 2760 (26 too little). The model uses `stair_window_left`.
+- [ ] Kitchen window wall: left + window + right is 3819, but `kitchen_width` is 3801 (18 too much). The model uses `kitchen_window_left`.
 - [ ] Outside of the extension: is it flush with the house on the north side too? The drawing assumes that it is.
 
 ## Decide
@@ -34,7 +37,7 @@ Write `Y` in the `measured` column when a value is measured.
 
 - [x] Import the latest measurements (109 parameters) and remove the old names
 - [x] Outer walls and inner walls
-- [ ] Openings for windows and doors
+- [x] Openings for windows and doors
 - [ ] Floor and ceiling
 - [ ] New wall and new door as separate parts, so they can be hidden
 - [ ] Stairs
