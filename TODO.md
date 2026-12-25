@@ -40,7 +40,7 @@ Write `Y` in the `measured` column when a value is measured.
 - [x] Outer walls and inner walls
 - [x] Openings for windows and doors
 - [x] Floor covering, one part per room
-- [x] Brick on the original house and red horizontal wood panel on the extension (images: remake them if a wall, window or door changes size or place)
+- [x] Brick on the original house and red horizontal wood panel on the extension (in renders they follow the parameters; the images in the normal view must be remade if a wall, window or door changes)
 - [ ] Choose an appearance for each floor
 - [ ] Ceiling
 - [ ] Stair opening in the floor: replace the temporary part `Floor stairs`
