@@ -94,8 +94,10 @@ door_living_dining_width,876 mm,Y,mm,MEASURED
 door_living_dining_height,2058 mm,Y,mm,MISSING
 door_living_dining_back,2468 mm,Y,mm,MEASURED: back wall to door
 door_living_dining_new_width,650 mm + 530 mm,PLANNED,mm,PLANNED: new wider opening
-door_living_dining_new_height,door_living_dining_height,PLANNED,mm,PLANNED: new wider opening; same height as today until decided
+door_living_dining_new_height,2290 mm,PLANNED,mm,PLANNED: new wider opening; double doors 2278.5 + 5 above + 6.5 below
 door_living_dining_new_back,(dining_depth - door_living_dining_new_width) / 2,PLANNED,mm,PLANNED: back wall to new opening; centered on the wall
+door_a_angle,90 deg,PLANNED,deg,PLANNED: double-door-a; 0 = closed; 90 = open into the dining room; max 175
+door_b_angle,90 deg,PLANNED,deg,PLANNED: double-door-b; 0 = closed; 90 = open into the dining room; max 180
 door_living_landing_width,851 mm,Y,mm,MEASURED
 door_living_landing_height,2055 mm,Y,mm,MISSING
 door_living_landing_left,425 mm,Y,mm,CHECK: left wall to door; is 450 the right reading?

@@ -26,8 +26,7 @@ Write `Y` in the `measured` column when a value is measured.
 - [ ] Have the wall between kitchen and dining room checked before removing it: it is probably load-bearing (thick wall in the middle of the house). If it is, a beam is needed, and an `anmälan` to the municipality.
 - [ ] Same check for the wall between hall and kitchen. Have all the removed walls judged together: with both gone, little is left to carry the floor above in the middle of the house.
 - [ ] Same check for the wider opening between living room and dining room (longer lintel).
-- [ ] Height of the new opening between living room and dining room (`door_living_dining_new_height`). It is 2058 like today, but the double doors in `house-parts` are 2278.5 high.
-- [ ] Width of the same opening: 1180 is exactly the two door leaves (650 + 530). Add frame and gaps.
+- [ ] Frame for the double doors: the opening (1180 x 2290) only has room for the doors and 5 mm gaps. Make it larger if a frame goes inside it.
 
 ## Measure for the complete 3D model
 
@@ -51,6 +50,7 @@ Write `Y` in the `measured` column when a value is measured.
 - [ ] Stair opening in the floor: replace the temporary part `Floor stairs`
 - [x] New wall as a separate part, and new door as a timeline step that can be suppressed
 - [x] Planned: open hall, kitchen and dining room, wider centered opening to the living room (the timeline steps that start with `Planned:` can be suppressed)
+- [x] Double doors between living room and dining room, linked from `house-parts` (angles: `door_a_angle`, `door_b_angle`; open a first, close it last)
 - [ ] Stairs
 - [ ] Other floors
 - [ ] Roof
