@@ -23,6 +23,10 @@ Write `Y` in the `measured` column when a value is measured.
 - [ ] Final position of the new wall between bedroom and pantry (`bedroom_depth`). At 4950 it is centered between windows 4 and 5. It fits between 4813 and 5086.
 - [ ] Position and size of the new door between kitchen and pantry (`door_kitchen_pantry_...`).
 - [ ] Have the wall between kitchen and extension checked before making the door opening: is it load-bearing, and does the municipality need a notification (anmälan)?
+- [ ] Have the wall between kitchen and dining room checked before removing it: it is probably load-bearing (thick wall in the middle of the house). If it is, a beam is needed, and an `anmälan` to the municipality.
+- [ ] Same check for the wider opening between living room and dining room (longer lintel).
+- [ ] Height of the new opening between living room and dining room (`door_living_dining_new_height`). It is 2058 like today, but the double doors in `house-parts` are 2278.5 high.
+- [ ] Width of the same opening: 1180 is exactly the two door leaves (650 + 530). Add frame and gaps.
 
 ## Measure for the complete 3D model
 
@@ -45,6 +49,7 @@ Write `Y` in the `measured` column when a value is measured.
 - [ ] Ceiling
 - [ ] Stair opening in the floor: replace the temporary part `Floor stairs`
 - [x] New wall as a separate part, and new door as a timeline step that can be suppressed
+- [x] Planned: open kitchen and dining room, wider centered opening to the living room (the timeline steps that start with `Planned:` can be suppressed)
 - [ ] Stairs
 - [ ] Other floors
 - [ ] Roof

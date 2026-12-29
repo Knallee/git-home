@@ -93,6 +93,9 @@ door_hall_closet_right,59 mm,Y,mm,MISSING: door to right hall wall
 door_living_dining_width,876 mm,Y,mm,MEASURED
 door_living_dining_height,2058 mm,Y,mm,MISSING
 door_living_dining_back,2468 mm,Y,mm,MEASURED: back wall to door
+door_living_dining_new_width,650 mm + 530 mm,PLANNED,mm,PLANNED: new wider opening
+door_living_dining_new_height,door_living_dining_height,PLANNED,mm,PLANNED: new wider opening; same height as today until decided
+door_living_dining_new_back,(dining_depth - door_living_dining_new_width) / 2,PLANNED,mm,PLANNED: back wall to new opening; centered on the wall
 door_living_landing_width,851 mm,Y,mm,MEASURED
 door_living_landing_height,2055 mm,Y,mm,MISSING
 door_living_landing_left,425 mm,Y,mm,CHECK: left wall to door; is 450 the right reading?
