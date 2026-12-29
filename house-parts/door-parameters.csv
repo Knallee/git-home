@@ -1,0 +1,9 @@
+name,unit,expression,value,comment,favorite
+door_a_width,mm,530,530,,false
+door_height,mm,2278.5,2278.5,,false
+door_thickness,mm,25,25,,false
+inlay_offset1,mm,105,105,,false
+inlay_space,mm,110,110,,false
+inlay2_height,mm,150,150,,false
+profile_a,mm,15,15,,false
+profile_b,mm,20,20,,false
