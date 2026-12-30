@@ -96,14 +96,13 @@ door_living_dining_back,2468 mm,Y,mm,MEASURED: back wall to door
 door_living_dining_new_width,650 mm + 530 mm,PLANNED,mm,PLANNED: new wider opening
 door_living_dining_new_height,2290 mm,PLANNED,mm,PLANNED: new wider opening; double doors 2278.5 + 5 above + 6.5 below
 door_living_dining_new_back,(dining_depth - door_living_dining_new_width) / 2,PLANNED,mm,PLANNED: back wall to new opening; centered on the wall
-door_a_angle,90 deg,PLANNED,deg,PLANNED: double-door-a; 0 = closed; 90 = open into the dining room; max 175
-door_b_angle,90 deg,PLANNED,deg,PLANNED: double-door-b; 0 = closed; 90 = open into the dining room; max 180
+door_a_angle,175 deg,PLANNED,deg,PLANNED: double-door-a; 0 = closed; 90 = open into the dining room; max 175
+door_b_angle,175 deg,PLANNED,deg,PLANNED: double-door-b; 0 = closed; 90 = open into the dining room; max 180
 door_living_landing_width,851 mm,Y,mm,MEASURED
 door_living_landing_height,2055 mm,Y,mm,MISSING
 door_living_landing_left,425 mm,Y,mm,CHECK: left wall to door; is 450 the right reading?
-door_kitchen_pantry_width,830 mm,PLANNED,mm,PLANNED: new door
-door_kitchen_pantry_height,2200 mm,PLANNED,mm,PLANNED: new door
-door_kitchen_pantry_back,1110 mm,PLANNED,mm,PLANNED: in kitchen: back wall to new door; assumed centered
+door_kitchen_pantry_width,1000 mm,PLANNED,mm,PLANNED: new opening
+door_kitchen_pantry_height,2200 mm,PLANNED,mm,PLANNED: new opening
 opening_kitchen_dining_width,875 mm,Y,mm,MISSING
 opening_kitchen_dining_height,2042 mm,Y,mm,MISSING
 opening_kitchen_dining_left,1527 mm,Y,mm,MISSING: in kitchen: left wall to opening
@@ -114,3 +113,72 @@ opening_dining_bedroom_back,716 mm,Y,mm,MISSING: back wall to opening
 opening_pantry_front_width,1100 mm,,mm,MISSING: existing opening in the front wall; estimated from the printed plan
 opening_pantry_front_height,2000 mm,,mm,MISSING: existing opening; estimated
 opening_pantry_front_left,510 mm,,mm,MISSING: in pantry: left wall to existing opening; estimated from the printed plan
+kitchen_worktop_depth,700 mm,PLANNED,mm,PLANNED: from the window wall
+kitchen_worktop_height,900 mm,PLANNED,mm,PLANNED: floor to top; also stove and island
+kitchen_worktop_thickness,40 mm,PLANNED,mm,PLANNED: concrete
+kitchen_worktop_end_gap,50 mm,PLANNED,mm,PLANNED: worktop to the line of the WC/closet wall
+kitchen_length,kitchen_width - kitchen_worktop_end_gap,PLANNED,mm,PLANNED: pantry wall to end of worktop; calculated
+kitchen_spice_drawer_width,200 mm,PLANNED,mm,PLANNED: pantry wall to stove
+stove_width,900 mm,PLANNED,mm,PLANNED: free-standing stove
+stove_depth,600 mm,PLANNED,mm,PLANNED: free-standing stove; without handles
+stove_leg_height,140 mm,PLANNED,mm,PLANNED: free-standing stove
+stove_wall_gap,100 mm,PLANNED,mm,PLANNED: window wall to stove; the shelf is here
+kitchen_sink_width,780 mm,PLANNED,mm,PLANNED: centered on the window
+kitchen_sink_depth,400 mm,PLANNED,mm,PLANNED: front to back
+kitchen_sink_bowl_depth,180 mm,PLANNED,mm,PLANNED: top of worktop to bottom of sink
+kitchen_sink_wall_gap,200 mm,PLANNED,mm,PLANNED: window wall to sink
+kitchen_sink_left,kitchen_width - kitchen_window_left - (kitchen_window_width + kitchen_sink_width) / 2,PLANNED,mm,PLANNED: pantry wall to sink; calculated so that it is centered on the window
+kitchen_dishwasher_width,600 mm,PLANNED,mm,PLANNED: hidden dishwasher right of the sink
+kitchen_backsplash_height,80 mm,PLANNED,mm,PLANNED: standing concrete part along the wall
+kitchen_backsplash_thickness,20 mm,PLANNED,mm,PLANNED: standing concrete part along the wall
+kitchen_shelf_depth,100 mm,PLANNED,mm,PLANNED: box shelf behind the stove
+kitchen_shelf_past_stove,100 mm,PLANNED,mm,PLANNED: shelf and steel backsplash continue past the stove
+steel_backsplash_thickness,3 mm,PLANNED,mm,PLANNED: stainless steel behind the stove; from the shelf up to the hood
+kitchen_brick_thickness,2 mm,PLANNED,mm,PLANNED: surface layer sunk into the wall; only for the look
+cabinet_front_inset,40 mm,PLANNED,mm,PLANNED: edge of worktop to cabinet fronts
+cabinet_end_inset,30 mm,PLANNED,mm,PLANNED: end of worktop to side of cabinet
+cabinet_frame_width,20 mm,PLANNED,mm,PLANNED: frame around the doors and drawers
+cabinet_front_gap,3 mm,PLANNED,mm,PLANNED: gap around each door and drawer
+cabinet_front_thickness,19 mm,PLANNED,mm,PLANNED: doors and drawers
+cabinet_front_border,56 mm,PLANNED,mm,PLANNED: raised border on framed doors and drawers
+cabinet_front_recess,13 mm,PLANNED,mm,PLANNED: depth of the panel inside the border
+cabinet_front_bottom_gap,10 mm,PLANNED,mm,PLANNED: skirting board to doors and drawers
+cabinet_front_top_gap,25 mm,PLANNED,mm,PLANNED: doors and drawers to underside of worktop
+skirting_board_height,145 mm,PLANNED,mm,PLANNED: profile from Sekelskifte
+skirting_board_thickness,22 mm,PLANNED,mm,PLANNED: profile from Sekelskifte
+knob_diameter,25 mm,PLANNED,mm,PLANNED: ball
+knob_depth,33 mm,PLANNED,mm,PLANNED: front of cabinet to outside of ball
+knob_plate_diameter,24 mm,PLANNED,mm,PLANNED: base plate
+knob_plate_thickness,3 mm,PLANNED,mm,PLANNED: base plate
+knob_edge_distance,28 mm,PLANNED,mm,PLANNED: edge of door to center of knob
+dishwasher_handle_width,96 mm,PLANNED,mm,PLANNED: between the screws
+dishwasher_handle_diameter,8 mm,PLANNED,mm,PLANNED: round bar
+dishwasher_handle_depth,35 mm,PLANNED,mm,PLANNED: front of cabinet to outside of handle
+upper_cabinet_width,500 mm,PLANNED,mm,PLANNED: centered above the cabinet to the right
+upper_cabinet_depth,300 mm,PLANNED,mm,PLANNED: including doors
+upper_cabinet_above_window,50 mm,PLANNED,mm,PLANNED: top of window to top of cabinet
+hood_width,898 mm,PLANNED,mm,PLANNED: IKEA OMNEJD 105.217.35
+hood_depth,599 mm,PLANNED,mm,PLANNED: IKEA OMNEJD 105.217.35
+hood_above_stove,700 mm,PLANNED,mm,PLANNED: at least 650 above gas; the hood allows 968 to 1315 from its underside to the ceiling
+hood_body_height,58 mm,PLANNED,mm,PLANNED: lower part; estimated
+hood_rack_height,177 mm,PLANNED,mm,PLANNED: underside to top of spice rack
+hood_chimney_width,280 mm,PLANNED,mm,PLANNED: IKEA OMNEJD 105.217.35
+island_side_space,1100 mm,PLANNED,mm,PLANNED: island to the walls on both sides
+island_width,kitchen_width - 2 * island_side_space,PLANNED,mm,PLANNED: calculated
+island_base_depth,800 mm,PLANNED,mm,PLANNED: worktop above the base
+island_overhang,250 mm,PLANNED,mm,PLANNED: worktop towards the dining room
+display_cabinet_width,1500 mm,PLANNED,mm,PLANNED: centered between the bedroom opening and the island
+display_cabinet_height,2280 mm,PLANNED,mm,PLANNED: same as the double doors
+display_cabinet_lower_height,860 mm,PLANNED,mm,PLANNED: including concrete top
+display_cabinet_lower_depth,400 mm,PLANNED,mm,PLANNED: including concrete top
+display_cabinet_upper_depth,300 mm,PLANNED,mm,PLANNED: including glass doors
+display_cabinet_top_thickness,30 mm,PLANNED,mm,PLANNED: concrete
+display_cabinet_end_inset,24 mm,PLANNED,mm,PLANNED: end of concrete top to side of cabinet
+patio_door_frame_width,45 mm,PLANNED,mm,PLANNED: fixed frame in the opening
+patio_door_border_width,85 mm,PLANNED,mm,PLANNED: sides of the door leaf
+patio_door_top_rail,95 mm,PLANNED,mm,PLANNED: top of the door leaf
+patio_door_bottom_rail,140 mm,PLANNED,mm,PLANNED: floor to glass
+patio_door_bar_width,28 mm,PLANNED,mm,PLANNED: bars between the 2 x 4 panes
+patio_door_thickness,45 mm,PLANNED,mm,PLANNED: door leaf
+door_kitchen_pantry_front_gap,100 mm,PLANNED,mm,PLANNED: front of kitchen to pantry opening
+door_kitchen_pantry_back,kitchen_depth - kitchen_worktop_depth - door_kitchen_pantry_front_gap - door_kitchen_pantry_width,PLANNED,mm,PLANNED: in kitchen: back wall to new opening; calculated
